@@ -4,6 +4,11 @@ public class ThemeManager
 {
     private Theme currentTheme;
 
+    public ThemeManager()
+    {
+        // Default to WIMBLEDON theme
+        currentTheme = new Wimbledon();
+    }
     public ThemeManager(ThemesList themeChoice)
     {
         switch (themeChoice)
