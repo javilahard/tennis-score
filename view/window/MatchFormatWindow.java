@@ -1,4 +1,4 @@
-package view;
+package view.window;
 
 import javax.swing.*;
 import java.awt.*;
@@ -37,21 +37,31 @@ public class MatchFormatWindow extends JFrame
         line2Panel.setLayout(new FlowLayout());
         singlesButton = new JButton("SINGLES");
         singlesButton.setAlignmentX(CENTER_ALIGNMENT);
-        singlesButton.setBackground(Color.DARK_GRAY);
-        singlesButton.setForeground(Color.WHITE);
-        singlesButton.setFocusPainted(false);
         line2Panel.add(singlesButton);
         mainPanel.add(line2Panel);
+
+        singlesButton.addActionListener(new java.awt.event.ActionListener()
+        {
+            public void actionPerformed(java.awt.event.ActionEvent evt)
+            {
+                singlesButtonActionPerformed(evt);
+            }
+        });
 
         line3Panel = new JPanel();
         line3Panel.setLayout(new FlowLayout());
         doublesButton = new JButton("DOUBLES");
         doublesButton.setAlignmentX(CENTER_ALIGNMENT);
-        doublesButton.setBackground(Color.DARK_GRAY);
-        doublesButton.setForeground(Color.WHITE);
-        doublesButton.setFocusPainted(false);
         line3Panel.add(doublesButton);
         mainPanel.add(line3Panel);
+
+        doublesButton.addActionListener(new java.awt.event.ActionListener()
+        {
+            public void actionPerformed(java.awt.event.ActionEvent evt)
+            {
+                doublesButtonActionPerformed(evt);
+            }
+        });
 
         line4Panel = new JPanel();
         line4Panel.setLayout(new FlowLayout());
@@ -70,5 +80,13 @@ public class MatchFormatWindow extends JFrame
         setTitle("Match Format Selection");
         setResizable(false);
         setVisible(true);
+    }
+    private void singlesButtonActionPerformed(java.awt.event.ActionEvent evt)
+    {
+        singlesButton.setForeground(Color.BLUE);
+    }
+    private void doublesButtonActionPerformed(java.awt.event.ActionEvent evt)
+    {
+        doublesButton.setForeground(Color.BLUE);
     }
 }
