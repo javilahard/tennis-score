@@ -6,8 +6,7 @@ public class ThemeManager
 
     public ThemeManager()
     {
-        // Default to WIMBLEDON theme
-        currentTheme = new Wimbledon();
+        currentTheme = new AustralianOpen();
     }
     public ThemeManager(ThemesList themeChoice)
     {
@@ -26,7 +25,7 @@ public class ThemeManager
                 currentTheme = new USOpen();
                 break;
             default:
-                currentTheme = new Wimbledon(); // Default theme
+                currentTheme = new AustralianOpen(); // Default theme
         }
     }
 

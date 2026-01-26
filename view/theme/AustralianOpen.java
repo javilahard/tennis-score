@@ -1,6 +1,7 @@
 package view.theme;
 
 import java.awt.Color;
+import java.awt.Font;
 
 public class AustralianOpen extends Theme
 {
@@ -10,7 +11,7 @@ public class AustralianOpen extends Theme
         this.primaryColor = new Color(25, 145, 208); // Light Blue
         this.secondaryColor = new Color(10, 60, 87); // Dark Blue
         this.tertiaryColor = new Color(255, 255, 255); // White
-        this.fontName = "Century Gothic";
-        this.fontStyle = "Plain";
+        this.titleFont = new Font("Century Gothic", Font.BOLD, 40);
+        this.textFont = new Font("Century Gothic", Font.BOLD, 30);
     }
 }

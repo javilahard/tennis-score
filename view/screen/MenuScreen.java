@@ -1,7 +1,7 @@
-package screen;
+package view.screen;
 
+import java.awt.Cursor;
 import javax.swing.*;
-
 import view.theme.*;
 
 public class MenuScreen extends JPanel
@@ -32,6 +32,10 @@ public class MenuScreen extends JPanel
 
         this.setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
 
+        newMatchJButton.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+        loadMatchJButton.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+        settingsJButton.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+
         line1JPanel.add(titleJLabel);
         line2JPanel.add(newMatchJButton);
         line3JPanel.add(loadMatchJButton);
@@ -49,23 +53,29 @@ public class MenuScreen extends JPanel
         line3JPanel.setBackground(theme.getPrimaryColor());
         line4JPanel.setBackground(theme.getPrimaryColor());
         
-        titleJLabel.setText("Tennis Score");
-        //titleJLabel.setFont(theme.getFontName());
+        titleJLabel.setText(" Tennis Match Manager ");
+        titleJLabel.setFont(theme.getTitleFont());
         titleJLabel.setForeground(theme.getTertiaryColor());
 
         newMatchJButton.setText("New Match");
-        //newMatchJButton.setFont(theme.getFontName());
+        newMatchJButton.setFont(theme.getTextFont());
         newMatchJButton.setBackground(theme.getSecondaryColor());
         newMatchJButton.setForeground(theme.getTertiaryColor());
+        newMatchJButton.setFocusPainted(false);
 
         loadMatchJButton.setText("Load Match");
-        //loadMatchJButton.setFont(theme.getFontName());
+        loadMatchJButton.setFont(theme.getTextFont());
         loadMatchJButton.setBackground(theme.getSecondaryColor());
         loadMatchJButton.setForeground(theme.getTertiaryColor());
+        loadMatchJButton.setFocusPainted(false);
 
         settingsJButton.setText("Settings");
-        //settingsJButton.setFont(theme.getFontName());
+        settingsJButton.setFont(theme.getTextFont());
         settingsJButton.setBackground(theme.getSecondaryColor());
         settingsJButton.setForeground(theme.getTertiaryColor());
+        settingsJButton.setFocusPainted(false);
+
+        this.setBorder(
+        BorderFactory.createLineBorder(theme.getSecondaryColor(), 4, true));
     }
 }

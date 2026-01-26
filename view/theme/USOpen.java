@@ -1,6 +1,7 @@
 package view.theme;
 
 import java.awt.Color;
+import java.awt.Font;
 
 public class USOpen extends Theme
 {
@@ -10,7 +11,7 @@ public class USOpen extends Theme
         this.primaryColor = new Color(0, 39, 140); // Blue
         this.secondaryColor = new Color(255, 212, 1); // Yellow
         this.tertiaryColor = new Color(255, 255, 255); // White
-        this.fontName = "Arial";
-        this.fontStyle = "Italic";
+        this.titleFont = new Font("Arial", Font.ITALIC, 40);
+        this.textFont = new Font("Arial", Font.ITALIC, 30);
     }
 }

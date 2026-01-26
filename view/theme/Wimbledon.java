@@ -1,6 +1,7 @@
 package view.theme;
 
 import java.awt.Color;
+import java.awt.Font;
 
 public class Wimbledon extends Theme
 {
@@ -10,7 +11,7 @@ public class Wimbledon extends Theme
         this.primaryColor = new Color(0, 118, 73); // Dark Green
         this.secondaryColor = new Color(89, 57, 135); // Purple
         this.tertiaryColor = new Color(255, 255, 255); // White
-        this.fontName = "Bauhaus 93";
-        this.fontStyle = "Italic";
+        this.titleFont = new Font("Bauhaus 93", Font.ITALIC, 40);
+        this.textFont = new Font("Bauhaus 93", Font.ITALIC, 30);
     }
 }

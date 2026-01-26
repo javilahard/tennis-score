@@ -1,18 +1,34 @@
 package view.window;
 
 import javax.swing.JFrame;
-
-import screen.MenuScreen;
+import view.screen.*;
 import view.theme.Theme;
 
 public class MainWindow extends JFrame
 {
     public MainWindow(Theme theme)
     {
+        showMenuScreen(theme);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setLocationRelativeTo(null);
+        this.setVisible(true);
+        setResizable(false);
+        pack();
+    }
+    public void showMenuScreen(Theme theme)
+    {
+        this.getContentPane().removeAll();
         MenuScreen menuScreen = new MenuScreen(theme);
         this.add(menuScreen);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        this.setSize(800, 600); // Adjust dimensions as needed
-        this.setVisible(true);
+        this.revalidate();
+        this.repaint();
+    }
+    public void showSettingsScreen(Theme theme)
+    {
+        this.getContentPane().removeAll();
+        SettingsScreen settingsScreen = new SettingsScreen();
+        this.add(settingsScreen);
+        this.revalidate();
+        this.repaint();
     }
 }

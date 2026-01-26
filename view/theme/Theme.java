@@ -1,6 +1,7 @@
 package view.theme;
 
 import java.awt.Color;
+import java.awt.Font;
 
 public abstract class Theme
 {
@@ -8,8 +9,9 @@ public abstract class Theme
     protected Color primaryColor;
     protected Color secondaryColor;
     protected Color tertiaryColor;
-    protected String fontName; // change to Font object if needed
-    protected String fontStyle; // e.g., "Bold", "Italic"
+    protected Font titleFont;
+    protected Font textFont;
+
     public String getName()
     {
         return name;
@@ -26,12 +28,12 @@ public abstract class Theme
     {
         return tertiaryColor;
     }
-    public String getFontName()
+    public Font getTitleFont()
     {
-        return fontName;
+        return titleFont;
     }
-    public String getFontStyle()
+    public Font getTextFont()
     {
-        return fontStyle;
+        return textFont;
     }
 }
