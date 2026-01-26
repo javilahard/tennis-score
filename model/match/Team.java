@@ -1,4 +1,4 @@
-package model.matchSettings;
+package model.match;
 
 public class Team {
     private Player player1;

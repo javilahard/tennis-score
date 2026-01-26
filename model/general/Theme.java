@@ -1,4 +1,4 @@
-package view.theme;
+package model.general;
 
 import java.awt.Color;
 import java.awt.Font;

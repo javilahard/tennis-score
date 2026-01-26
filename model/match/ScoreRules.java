@@ -1,4 +1,4 @@
-package model.matchSettings;
+package model.match;
 
 public class ScoreRules {
     private int maxOfSets;

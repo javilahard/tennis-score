@@ -1,14 +1,21 @@
-package view.theme;
+package controller;
 
-public class ThemeManager
+import model.general.AustralianOpen;
+import model.general.RolandGarros;
+import model.general.Theme;
+import model.general.ThemesList;
+import model.general.USOpen;
+import model.general.Wimbledon;
+
+public class ThemeController
 {
     private Theme currentTheme;
 
-    public ThemeManager()
+    public ThemeController(Theme theme)
     {
-        currentTheme = new AustralianOpen();
+        this.currentTheme = theme;
     }
-    public ThemeManager(ThemesList themeChoice)
+    public ThemeController(ThemesList themeChoice)
     {
         switch (themeChoice)
         {

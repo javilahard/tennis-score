@@ -1,4 +1,4 @@
-package view.theme;
+package model.general;
 
 public enum ThemesList
 {

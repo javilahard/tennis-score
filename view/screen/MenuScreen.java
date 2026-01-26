@@ -2,7 +2,8 @@ package view.screen;
 
 import java.awt.Cursor;
 import javax.swing.*;
-import view.theme.*;
+
+import model.general.Theme;
 
 public class MenuScreen extends JPanel
 {

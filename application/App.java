@@ -1,16 +1,28 @@
 package application;
 
-import view.language.Language;
-import view.language.LanguageManager;
-import view.theme.*;
+import controller.ThemeController;
+import controller.WindowController;
+import model.general.AustralianOpen;
+import model.general.Theme;
 import view.window.MainWindow;
-import view.window.WindowManager;
 
 public class App {
     public static void main(String[] args) {
-        ThemeManager themeManager = new ThemeManager();
-        Theme theme = themeManager.getCurrentTheme();
-        //LanguageManager language = new LanguageManager();
-        WindowManager windowManager = new WindowManager(theme);
+        // Inicialização dos controladores com suas respectias entidasdes
+        Theme theme = new AustralianOpen(); // Futuramente pegar isso de um arquivo externo
+        ThemeController themeController = new ThemeController(theme);
+        // Language language = new English();
+        // LanguageController languageController = new LanguageController();
+        MainWindow mainWindow = new MainWindow(theme);
+        WindowController windowController = new WindowController(mainWindow);
+
+        // Inicializar as entidades
+        // Inicializar as regras de negócio
+
+        //ThemeController themeManager = new ThemeController();
+        //Theme theme = themeManager.getCurrentTheme();
+        //LanguageManager languageManager = new LanguageManager();
+        // Language language = languageManager.getCurrentLanguage();
+        // WindowController windowManager = new WindowController(theme);
     }
 }
