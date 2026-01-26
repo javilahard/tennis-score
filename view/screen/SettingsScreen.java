@@ -4,7 +4,7 @@ import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-
+import java.awt.event.ActionListener;
 import model.general.Theme;
 
 import java.awt.Cursor;
@@ -82,5 +82,17 @@ public class SettingsScreen extends JPanel
 
         this.setBorder(
         BorderFactory.createLineBorder(theme.getSecondaryColor(), 4, true));
+    }
+    public void setThemeChangeListener(ActionListener listener)
+    {
+        themeJButton.addActionListener(listener);
+    }
+    public void setLanguageChangeListener(ActionListener listener)
+    {
+        languageJButton.addActionListener(listener);
+    }
+    public void setBackListener(ActionListener listener)
+    {
+        backJButton.addActionListener(listener);
     }
 }

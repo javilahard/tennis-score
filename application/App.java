@@ -3,7 +3,10 @@ package application;
 import controller.ThemeController;
 import controller.WindowController;
 import model.general.AustralianOpen;
+import model.general.RolandGarros;
 import model.general.Theme;
+import model.general.USOpen;
+import model.general.Wimbledon;
 import view.window.MainWindow;
 
 public class App {

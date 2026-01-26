@@ -1,19 +1,11 @@
 package view.window;
 
 import javax.swing.JFrame;
-
+import javax.swing.JPanel;
 import model.general.Theme;
-import view.screen.*;
 
 public class MainWindow extends JFrame
 {
-    /*
-    public MainWindow(Theme theme, Language language)
-    {
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        setLocationRelativeTo(null);
-    }
-    */
     private Theme theme;
     public MainWindow(Theme theme)
     {
@@ -21,39 +13,19 @@ public class MainWindow extends JFrame
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
     }
-    public void showMenuScreen()
+    public void showScreen(JPanel screen)
     {
         this.getContentPane().removeAll();
-        MenuScreen menuScreen = new MenuScreen(theme);
-        this.add(menuScreen);
-        this.revalidate();
-        this.repaint();
-        this.setVisible(true);
-        setResizable(false);
-        setLocationRelativeTo(null);
-        pack();
-    }
-    public void showSettingsScreen()
-    {
-        this.getContentPane().removeAll();
-        SettingsScreen settingsScreen = new SettingsScreen(theme);
-        this.add(settingsScreen);
+        this.add(screen);
         this.revalidate();
         this.repaint();
         this.setVisible(true);
         setResizable(false);
         pack();
     }
-    public void showMatchFormatScreen()
+    public Theme getTheme()
     {
-        this.getContentPane().removeAll();
-        MatchFormatScreen matchFormatScreen = new MatchFormatScreen(theme);
-        this.add(matchFormatScreen);
-        this.revalidate();
-        this.repaint();
-        this.setVisible(true);
-        setResizable(false);
-        pack();
+        return theme;
     }
     public void setTheme(Theme theme)
     {

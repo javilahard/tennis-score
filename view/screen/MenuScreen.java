@@ -2,7 +2,7 @@ package view.screen;
 
 import java.awt.Cursor;
 import javax.swing.*;
-
+import java.awt.event.ActionListener;
 import model.general.Theme;
 
 public class MenuScreen extends JPanel
@@ -78,5 +78,18 @@ public class MenuScreen extends JPanel
 
         this.setBorder(
         BorderFactory.createLineBorder(theme.getSecondaryColor(), 4, true));
+    }
+    // Adicionar Listeners dos botões
+    public void setNewMatchListener(ActionListener listener)
+    {
+        newMatchJButton.addActionListener(listener);
+    }
+    public void setLoadMatchListener(ActionListener listener)
+    {
+        loadMatchJButton.addActionListener(listener);
+    }
+    public void setSettingsListener(ActionListener listener)
+    {
+        settingsJButton.addActionListener(listener);
     }
 }
