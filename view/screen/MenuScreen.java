@@ -15,6 +15,7 @@ public class MenuScreen extends JPanel
     private JButton newMatchJButton;
     private JButton loadMatchJButton;
     private JButton settingsJButton;
+    
     public MenuScreen(Theme theme)
     {
         initializeComponents();

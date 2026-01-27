@@ -4,12 +4,12 @@ import javax.swing.BorderFactory;
 import javax.swing.JButton;
 import javax.swing.JLabel;
 import javax.swing.JPanel;
-
+import java.awt.event.ActionListener;
 import model.general.Theme;
 
 import java.awt.Cursor;
 
-public class MatchFormatScreen extends JPanel
+public class SelectFormatScreen extends JPanel
 {
     private JPanel line1JPanel;
     private JPanel line2JPanel;
@@ -19,7 +19,7 @@ public class MatchFormatScreen extends JPanel
     private JButton singlesJButton;
     private JButton doublesJButton;
     private JButton backJButton;
-    public MatchFormatScreen(Theme theme)
+    public SelectFormatScreen(Theme theme)
     {
         initializeComponents();
         apllyTheme(theme);
@@ -64,14 +64,14 @@ public class MatchFormatScreen extends JPanel
 
         singlesJButton.setText("Singles");
         singlesJButton.setFont(theme.getTextFont());
-        singlesJButton.setBackground(theme.getSecondaryColor());
-        singlesJButton.setForeground(theme.getTertiaryColor());
+        singlesJButton.setBackground(theme.getTertiaryColor());
+        singlesJButton.setForeground(theme.getSecondaryColor());
         singlesJButton.setFocusPainted(false);
 
         doublesJButton.setText("Doubles");
         doublesJButton.setFont(theme.getTextFont());
-        doublesJButton.setBackground(theme.getSecondaryColor());
-        doublesJButton.setForeground(theme.getTertiaryColor());
+        doublesJButton.setBackground(theme.getTertiaryColor());
+        doublesJButton.setForeground(theme.getSecondaryColor());
         doublesJButton.setFocusPainted(false);
 
         backJButton.setText("Back");
@@ -82,5 +82,17 @@ public class MatchFormatScreen extends JPanel
 
         this.setBorder(
         BorderFactory.createLineBorder(theme.getSecondaryColor(), 4, true));
+    }
+    public void setSinglesListener(ActionListener listener)
+    {
+        singlesJButton.addActionListener(listener);
+    }
+    public void setDoublesListener(ActionListener listener)
+    {
+        doublesJButton.addActionListener(listener);
+    }
+    public void setBackListener(ActionListener listener)
+    {
+        backJButton.addActionListener(listener);
     }
 }
